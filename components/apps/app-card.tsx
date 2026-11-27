@@ -21,7 +21,7 @@ export const AppCard = ({
 }: AppCardProps) => (
   <a
     href={href}
-    aria-labelledby={`${name}-title`}
+    aria-labelledby={`${href.replaceAll("/", "-")}-title`}
     className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition-colors hover:border-blue focus-visible:border-blue"
   >
     <div className="flex h-[260px] items-center justify-center bg-secondary p-6 min-[700px]:h-[320px] min-[700px]:p-8">
@@ -34,7 +34,7 @@ export const AppCard = ({
       />
     </div>
     <div className="flex flex-1 flex-col p-6 min-[700px]:p-8">
-      <h2 id={`${name}-title`} className="text-[2.35rem]">
+      <h2 id={`${href.replaceAll("/", "-")}-title`} className="text-[2.35rem]">
         {name}
       </h2>
       <p className="mt-4 mb-6">{description}</p>

@@ -1,10 +1,11 @@
-import { AppStoreButton } from "@/components/apps/app-store-button";
+import { AppDownloadButtons } from "@/components/apps/app-download-buttons";
 import { Container } from "@/components/shared/container";
 
 type AppHeaderSectionProps = {
   altText: string;
   appStoreLink: string;
   description: string;
+  googlePlayLink?: string;
   imageHeight: number;
   imageWidth: number;
   img: string;
@@ -15,6 +16,7 @@ export const AppHeaderSection = ({
   altText,
   appStoreLink,
   description,
+  googlePlayLink,
   imageHeight,
   imageWidth,
   img,
@@ -25,7 +27,10 @@ export const AppHeaderSection = ({
       <div>
         <h1 className="text-[clamp(4rem,8vw,6rem)]">{title}</h1>
         <p className="my-6 max-w-[530px]">{description}</p>
-        <AppStoreButton href={appStoreLink} />
+        <AppDownloadButtons
+          appStoreLink={appStoreLink}
+          googlePlayLink={googlePlayLink}
+        />
       </div>
       <div className="mt-8 bg-secondary p-6 min-[700px]:m-0 min-[700px]:p-7">
         <img

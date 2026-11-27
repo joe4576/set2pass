@@ -6,10 +6,21 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Our apps | Set2Pass",
   description:
-    "Explore DriveClass and MiSpeedo, driving apps from Set2Pass for route feedback and tracking your speed, direction and distance.",
+    "Explore Roundabout Simulator, DriveClass and MiSpeedo, driving apps from Set2Pass for junction practice, route feedback and tracking your journeys.",
 };
 
 const apps = [
+  {
+    name: "Roundabout Simulator",
+    href: "/apps/roundabout",
+    image: "/images/roundabout-simulator.jpg",
+    imageWidth: 1400,
+    imageHeight: 644,
+    imageAlt:
+      "Roundabout Simulator in-car view at a roundabout, looking right at oncoming traffic with the GO button showing",
+    description:
+      "Roundabout Simulator lets you practise the decisions that matter at real UK roundabouts and junctions. Watch the traffic, tap GO when you judge it’s safe, then replay your drive from any angle to see how close it was.",
+  },
   {
     name: "DriveClass",
     href: "/apps/driveclass",
@@ -43,8 +54,8 @@ const AppsPage = () => (
           Our apps
         </PageHeading>
         <p className="mt-6 max-w-[620px]">
-          Driving apps from Set2Pass, built to help you review your lessons and
-          keep track of your journeys.
+          Driving apps from Set2Pass, built to help you practise between
+          lessons, review your driving and keep track of your journeys.
         </p>
         <div className="mt-10 grid gap-8 min-[700px]:grid-cols-2">
           {apps.map((app) => (
