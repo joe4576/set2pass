@@ -24,12 +24,13 @@ const apps = [
   {
     name: "DriveClass",
     href: "/apps/driveclass",
-    image: "/images/driveclass.webp",
-    imageWidth: 483,
-    imageHeight: 483,
-    imageAlt: "DriveClass app showing a colour coded route map on an iPhone",
+    image: "/images/driveclass-route.webp",
+    imageWidth: 1320,
+    imageHeight: 2868,
+    imageAlt:
+      "DriveClass iPhone route map showing a demonstration drive with colour-coded feedback",
     description:
-      "Review your driving with a colour coded route map. See braking, acceleration and turns to find areas to work on in your next lesson.",
+      "Record lessons, review a colour-coded route, follow student history and progress, and share PDF reports with DriveClass.",
   },
   {
     name: "MiSpeedo",

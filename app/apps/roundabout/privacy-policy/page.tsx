@@ -1,4 +1,5 @@
 import { Container } from "@/components/shared/container";
+import { TextLink } from "@/components/shared/text-link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -18,6 +19,12 @@ const RoundaboutPrivacyPolicy = () => (
       size="reading"
       className="max-w-[820px] [&_h1]:text-[clamp(3rem,7vw,4.5rem)] [&_h2]:mt-11 [&_h2]:text-[28px] [&_ul]:mt-5 [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2.5 [&_ul]:pl-5 [&_li]:pl-1 [&_li]:[overflow-wrap:anywhere]"
     >
+      <TextLink
+        href="/apps/roundabout"
+        className="mb-7 inline-flex min-h-11 items-center text-[15px]"
+      >
+        Back to Roundabout Simulator
+      </TextLink>
       <h1>Privacy Policy</h1>
       <p className="mt-[22px]">
         This privacy policy explains how the <b>Roundabout Simulator</b> app
