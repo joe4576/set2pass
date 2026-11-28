@@ -38,9 +38,9 @@ const apps = [
     image: "/images/mispeedo.webp",
     imageWidth: 1280,
     imageHeight: 853,
-    imageAlt: "MiSpeedo app showing a digital speedometer on an iPhone",
+    imageAlt: "MiSpeedo app showing a digital speedometer",
     description:
-      "Track your speed, direction and distance in one place. Choose your display colours and calibrate the GPS speed to match your vehicle's speedometer.",
+      "See your speed, direction, distance, altitude and the road you're on in one place. Free for iPhone and Android, with no adverts.",
   },
 ];
 

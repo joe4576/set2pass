@@ -2,7 +2,7 @@ import { appLinks } from "@/lib/constants";
 import { AppCtaSection } from "@/components/apps/app-cta-section";
 import {
   AppFeaturesSection,
-  Feature,
+  type Feature,
 } from "@/components/apps/app-features-section";
 import { AppHeaderSection } from "@/components/apps/app-header-section";
 import type { Metadata } from "next";
@@ -10,56 +10,60 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "MiSpeedo | Set2Pass",
   description:
-    "MiSpeedo is an intuitive app developed by Set2Pass Driving School, designed to keep you informed about your speed, course, and distance while you drive.",
+    "MiSpeedo is a free speedometer app from Set2Pass Driving School for iPhone and Android: speed, course, distance, altitude and the road you’re on.",
+  alternates: { canonical: "/apps/mi-speedo" },
 };
 
 const features: Feature[] = [
   {
     title: "Introducing MiSpeedo",
     description:
-      "MiSpeedo is an intuitive app developed by Set2Pass Driving School, designed to keep you informed about your speed in various units while you drive. It also offers essential details about your direction (course) and diligently tracks the total distance you cover on your journey.",
+      "MiSpeedo shows your speed in mph, kph or knots while you drive. Tap the unit to switch. It also shows the direction you’re heading (your course), the distance you’ve covered on your journey, and your altitude in feet or metres.",
   },
   {
-    title: "Customise",
+    title: "Know where you are",
     description:
-      "With MiSpeedo, you'll always stay on track with accurate address information, regularly updated every 10 seconds. Plus, you have the freedom to customise the app's display colour theme to your liking, ensuring a personalised and enjoyable experience.",
+      "The name of the road you’re on is updated every 10 seconds. A GPS indicator shows the strength of your signal: green for a good fix, amber when it’s weak, and red when it’s lost. If the signal is lost, MiSpeedo blanks the speed rather than showing an old reading.",
   },
   {
     title: "Calibrate",
     description:
-      "Fine-tune the GPS speed displayed by the app to match your vehicle's speedometer. This is useful because many vehicle speedometers show a slightly faster speed than your actual travel speed. With MiSpeedo's calibration, you'll have the confidence of knowing your displayed speed aligns with your vehicle's performance.",
+      "Fine-tune the displayed speed to match your vehicle’s speedometer. Most speedometers read slightly faster than your true speed, so with calibration MiSpeedo agrees with what you see on your dashboard.",
   },
   {
-    title: "Easy to use",
+    title: "Make it yours",
     description:
-      "Whether you're on a road trip or just commuting, MiSpeedo is the reliable driving companion that keeps you informed, safe, and in control throughout your journey. Enjoy a smoother, more informed ride with MiSpeedo!",
+      "Choose the display colour you like. MiSpeedo keeps every colour readable on its black screen, lightening a colour that would be too dark. Choose what to show, and use it upright or turned sideways in landscape.",
+  },
+  {
+    title: "Drive safely",
+    description:
+      "Set MiSpeedo up before you set off, keep your eyes on the road, and always obey the speed limit. There’s no account to create and no adverts to get in the way.",
   },
 ];
-
-const appStoreLink = appLinks.mispeedo;
 
 const MiSpeedoPage = () => {
   return (
     <main id="main-content" tabIndex={-1}>
       <AppHeaderSection
         title="MiSpeedo"
-        description="An intuitive speedometer app developed by Set2Pass Driving School. Track your speed, direction, and distance in one place."
-        appStoreLink={appStoreLink}
+        description={
+          "A clear, easy-to-read speedometer from Set2Pass Driving School. See your speed, direction, distance, altitude and the road you’re on, all in one place. Free, with no adverts."
+        }
+        appStoreLink={appLinks.mispeedo}
         img="/images/mispeedo.webp"
         imageWidth={1280}
         imageHeight={853}
-        altText="MiSpeedo app showing a digital speedometer on an iPhone"
+        altText="MiSpeedo app showing a digital speedometer"
       />
-
       <AppFeaturesSection
-        title="Your reliable driving companion"
+        title={"Your easy-to-use driving companion"}
         features={features}
       />
-
       <AppCtaSection
-        title="Track your speed with confidence"
-        description="Download MiSpeedo from the App Store and enjoy a smoother, more informed ride."
-        appStoreLink={appStoreLink}
+        title={"Track your speed with confidence"}
+        description={"Download MiSpeedo free for iPhone from the App Store."}
+        appStoreLink={appLinks.mispeedo}
         buttonText="Get MiSpeedo"
         privacyPolicyLink="/apps/mi-speedo/privacy-policy"
       />

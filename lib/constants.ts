@@ -26,7 +26,7 @@ export const contactDetails = {
 
 export const appLinks = {
   driveclass: "https://apps.apple.com/gb/app/driveclass/id1495536306",
-  mispeedo: "https://apps.apple.com/app/mispeedo/id1498459907",
+  mispeedo: "https://apps.apple.com/gb/app/mispeedo/id1498459907",
   roundabout: "https://apps.apple.com/gb/app/roundabout-simulator/id1528882389",
   roundaboutGooglePlay:
     "https://play.google.com/store/apps/details?id=com.DriveGenics.RoundaboutSimulator",

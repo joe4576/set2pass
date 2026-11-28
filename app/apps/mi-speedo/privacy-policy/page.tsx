@@ -1,52 +1,230 @@
-import { TermsHeaderSection } from "@/components/terms/terms-header-section";
-import { Term, TermsListSection } from "@/components/terms/terms-section";
+import { Container } from "@/components/shared/container";
+import { TextLink } from "@/components/shared/text-link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "MiSpeedo Privacy Policy | Set2Pass",
   description:
-    "Privacy Policy for MiSpeedo, covering data collection, usage, and protection.",
+    "How the MiSpeedo app for iPhone and Android handles your information.",
+  alternates: { canonical: "/apps/mi-speedo/privacy-policy" },
 };
-
-const terms: Term[] = [
-  {
-    title: "Policy",
-    items: [
-      "The MiSpeedo application, hereinafter referred to as “the Service”, is intended for use as is.",
-      "This policy document is meant to help you understand what data we collect, why we collect it, and what we do with it.",
-      "If you choose to use the Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.",
-    ],
-  },
-  {
-    title: "Why do we request the LOCATION permission?",
-    items: [
-      "As you know, the Service is a speedometer application. We use location data to provide your speed. This information is not stored on your device.",
-    ],
-  },
-  {
-    title: "Information Collection, Use and Sharing",
-    items: [
-      "The location information that we request is retained on your device and is not distributed by us in any way.",
-      "The Service does not require an Internet connection and Cookies are neither requested by the Service nor stored by the Service on your device.",
-    ],
-  },
-  {
-    title: "Security",
-    items: [
-      "No Personal Information is stored by the Service apart from the saved track files. These stored track files are not encrypted in any way. Should you decide to share these via any of the available transmission services on your device, you should be advised that no method of electronic transmission or storage is 100% secure and reliable, and we therefore cannot guarantee any form of security.",
-    ],
-  },
-];
 
 const MiSpeedoPrivacyPolicy = () => {
   return (
-    <main id="main-content" tabIndex={-1}>
-      <TermsHeaderSection
-        title="Privacy Policy"
-        subtitle="MiSpeedo (“the Service”) collects and uses information only to provide and improve the app. By using the Service, you agree to this policy."
-      />
-
-      <TermsListSection terms={terms} />
+    <main
+      id="main-content"
+      tabIndex={-1}
+      className="pt-10 pb-20 min-[700px]:pt-[60px] min-[700px]:pb-[100px]"
+    >
+      <Container
+        size="reading"
+        className="max-w-[820px] [&_h1]:text-[clamp(3rem,7vw,4.5rem)] [&_h2]:mt-11 [&_h2]:text-[28px] [&_ul]:mt-5 [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2.5 [&_ul]:pl-5 [&_li]:pl-1 [&_li]:[overflow-wrap:anywhere]"
+      >
+        <TextLink
+          className="mb-7 inline-flex min-h-11 items-center text-[15px]"
+          href="/apps/mi-speedo"
+        >
+          Back to MiSpeedo
+        </TextLink>
+        <h1>Privacy Policy</h1>
+        <p className="mt-[22px]">
+          This privacy policy explains how the <b>MiSpeedo</b> app (“the app”)
+          for iPhone and Android handles information. In short: the app uses
+          your location on your device to show your speed, it has no account,
+          adverts or analytics, and nothing about you is sent to us.
+        </p>
+        <p className="mt-3.5 text-[15px] text-muted-foreground">
+          Effective from 28 November 2026. Applies to MiSpeedo version 3.0 and
+          later on the App Store and Google Play. Earlier versions are covered
+          under “Older versions” below.
+        </p>
+        <h2>Who we are</h2>
+        <ul>
+          <li>
+            MiSpeedo is published by Michael Brown, trading as Set2Pass Driving
+            School, who is responsible for this policy and for any personal
+            information described in it (the “data controller” under UK data
+            protection law).
+          </li>
+          <li>
+            Privacy questions and requests:{" "}
+            <TextLink href="mailto:drivegenics@gmail.com">
+              drivegenics@gmail.com
+            </TextLink>
+            . We aim to reply within one month.
+          </li>
+        </ul>
+        <h2>Your location</h2>
+        <ul>
+          <li>
+            MiSpeedo is a speedometer, so it asks for permission to use your
+            precise location while the app is open. It uses your location to
+            work out your speed, course, altitude and the distance you have
+            travelled, and to find the name of the road you are on.
+          </li>
+          <li>
+            The app never uses your location in the background, and it stops as
+            soon as you leave it. You can turn location access off at any time
+            in your device’s settings; the app then cannot show your speed.
+          </li>
+          <li>
+            Your speed, course, altitude and trip distance are worked out on
+            your device and kept only in its memory while the app is open. They
+            are not saved, and they are not sent to us.
+          </li>
+          <li>
+            To show the road name, the app uses your device’s built-in address
+            lookup, at most once every 10 seconds. This sends your current
+            position to Apple (on iPhone) or Google (on Android), which return
+            the name of the road. Apple and Google handle this under their own
+            privacy policies:{" "}
+            <TextLink
+              href="https://www.apple.com/legal/privacy/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Apple Privacy Policy
+            </TextLink>{" "}
+            and{" "}
+            <TextLink
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy
+            </TextLink>
+            . We never receive your location or the road name.
+          </li>
+        </ul>
+        <h2>Information kept on your device</h2>
+        <ul>
+          <li>
+            Your settings (speed, distance and altitude units, speed
+            calibration, which readouts to show, and your display colour) are
+            saved on your device so the app works the same way next time.
+          </li>
+          <li>
+            On Android, if you have turned on backup in your device settings,
+            these settings are included in your device backup to your Google
+            account so they can be restored on a new phone. Nothing else from
+            the app is backed up.
+          </li>
+          <li>The app does not save your journeys, routes or locations.</li>
+        </ul>
+        <h2>What the app does not do</h2>
+        <ul>
+          <li>
+            There is no account or sign-in, and the app does not collect or send
+            us your name, email address, location, contacts, device identifiers,
+            usage data or diagnostics.
+          </li>
+          <li>
+            There are no adverts, no analytics and no tracking, and the app does
+            not use cookies.
+          </li>
+          <li>The app asks for no permissions other than location.</li>
+        </ul>
+        <h2>Crash reports</h2>
+        <ul>
+          <li>
+            If you have chosen in your device settings to share crash or
+            diagnostic reports with app developers, Apple or Google may show us
+            anonymous crash information, which we use only to fix problems. It
+            does not identify you.
+          </li>
+        </ul>
+        <h2>Older versions</h2>
+        <ul>
+          <li>
+            Versions of MiSpeedo before 3.0 showed adverts from Google AdMob. In
+            those versions, Google may have used your device’s advertising
+            identifier, information about how you used the app, and crash data
+            to show and measure adverts, under the{" "}
+            <TextLink
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google advertising policies
+            </TextLink>
+            . Version 3.0 removes AdMob completely; updating the app stops this.
+          </li>
+        </ul>
+        <h2>If you contact us</h2>
+        <ul>
+          <li>
+            If you email us, we use your email address and what you tell us only
+            to answer you. We do this because we have a legitimate interest in
+            helping our users.
+          </li>
+          <li>
+            We keep your messages only as long as needed to deal with your
+            enquiry, and delete them within 12 months unless the law requires us
+            to keep them longer. Our email provider stores messages on our
+            behalf.
+          </li>
+          <li>Please don’t send us passwords or payment card details.</li>
+        </ul>
+        <h2>Sharing your information</h2>
+        <ul>
+          <li>
+            We do not sell, rent or share any information about you. Because the
+            app sends us no personal information, there is nothing for us to
+            share with other companies.
+          </li>
+        </ul>
+        <h2>Keeping and deleting information</h2>
+        <ul>
+          <li>
+            We hold no information about you from the app, so there is nothing
+            for us to delete.
+          </li>
+          <li>
+            To remove everything the app keeps on your device, delete the app,
+            or on Android clear its storage in Settings.
+          </li>
+          <li>
+            To ask us to delete any emails you have sent us, contact us at the
+            address above.
+          </li>
+        </ul>
+        <h2>Children</h2>
+        <ul>
+          <li>
+            MiSpeedo is designed for drivers and is not aimed at children under
+            13. It collects no personal information from anyone, including
+            children.
+          </li>
+        </ul>
+        <h2>Your rights</h2>
+        <ul>
+          <li>
+            Under UK data protection law you can ask to see, correct or delete
+            personal information we hold about you, object to how we use it, or
+            ask us to restrict it. Contact us at the address above.
+          </li>
+          <li>
+            If you are unhappy with how we have handled your information, you
+            can complain to the Information Commissioner’s Office at{" "}
+            <TextLink
+              href="https://ico.org.uk/make-a-complaint/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ico.org.uk
+            </TextLink>
+            .
+          </li>
+        </ul>
+        <h2>Changes to this policy</h2>
+        <ul>
+          <li>
+            If the app ever starts handling information differently, we will
+            update this policy and its effective date before that version is
+            released.
+          </li>
+        </ul>
+      </Container>
     </main>
   );
 };
