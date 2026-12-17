@@ -94,6 +94,7 @@ const DriveClassPage = () => {
     <main id="main-content" tabIndex={-1}>
       <AppHeaderSection
         title="DriveClass"
+        href="/apps/driveclass"
         description="Turn a drive into clear, visual feedback. Record a lesson, review braking, acceleration and cornering on a colour-coded route, then talk through the results together. Keep student history, follow progress and share a useful report, all from your phone."
         appStoreLink={appLinks.driveclass}
         img="/images/driveclass-route.webp"
@@ -103,13 +104,7 @@ const DriveClassPage = () => {
         altText="DriveClass's current iPhone route map, showing a demonstration drive with colour-coded feedback"
         imageCaption="Current iPhone app. Screenshots show fictional lesson data."
       >
-        <TextLink
-          href="#support"
-          className="mt-5 inline-flex min-h-11 items-center"
-        >
-          Help and support
-        </TextLink>
-        <p className="mt-2 text-[15px] text-muted-foreground">
+        <p className="mt-5 text-[15px] text-muted-foreground">
           Free. No adverts, sign-in or in-app purchases.
         </p>
       </AppHeaderSection>

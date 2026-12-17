@@ -47,6 +47,7 @@ const MiSpeedoPage = () => {
     <main id="main-content" tabIndex={-1}>
       <AppHeaderSection
         title="MiSpeedo"
+        href="/apps/mi-speedo"
         description={
           "A clear, easy-to-read speedometer from Set2Pass Driving School. See your speed, direction, distance, altitude and the road you’re on, all in one place. Free, with no adverts."
         }

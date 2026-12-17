@@ -1,5 +1,5 @@
+import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Container } from "@/components/shared/container";
-import { TextLink } from "@/components/shared/text-link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,18 +13,23 @@ const RoundaboutPrivacyPolicy = () => (
   <main
     id="main-content"
     tabIndex={-1}
-    className="pt-10 pb-20 min-[700px]:pt-[60px] min-[700px]:pb-[100px]"
+    className="pt-4 pb-20 min-[700px]:pt-6 min-[700px]:pb-[100px]"
   >
+    <Container size="reading" className="max-w-[820px]">
+      <Breadcrumbs
+        className="mb-4 min-[700px]:mb-8"
+        items={[
+          { href: "/", label: "Home" },
+          { href: "/apps", label: "Our apps" },
+          { href: "/apps/roundabout", label: "Roundabout Simulator" },
+          { href: "/apps/roundabout/privacy-policy", label: "Privacy Policy" },
+        ]}
+      />
+    </Container>
     <Container
       size="reading"
       className="max-w-[820px] [&_h1]:text-[clamp(3rem,7vw,4.5rem)] [&_h2]:mt-11 [&_h2]:text-[28px] [&_ul]:mt-5 [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2.5 [&_ul]:pl-5 [&_li]:pl-1 [&_li]:[overflow-wrap:anywhere]"
     >
-      <TextLink
-        href="/apps/roundabout"
-        className="mb-7 inline-flex min-h-11 items-center text-[15px]"
-      >
-        Back to Roundabout Simulator
-      </TextLink>
       <h1>Privacy Policy</h1>
       <p className="mt-[22px]">
         This privacy policy explains how the <b>Roundabout Simulator</b> app

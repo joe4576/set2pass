@@ -1,4 +1,5 @@
 import { AppCard } from "@/components/apps/app-card";
+import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Container } from "@/components/shared/container";
 import { PageHeading } from "@/components/shared/page-heading";
 import type { Metadata } from "next";
@@ -47,10 +48,17 @@ const apps = [
 const AppsPage = () => (
   <main id="main-content" tabIndex={-1}>
     <section
-      className="py-10 min-[700px]:py-[60px]"
+      className="pt-4 pb-10 min-[700px]:pt-6 min-[700px]:pb-[60px]"
       aria-labelledby="apps-title"
     >
       <Container>
+        <Breadcrumbs
+          className="mb-4 min-[700px]:mb-8"
+          items={[
+            { href: "/", label: "Home" },
+            { href: "/apps", label: "Our apps" },
+          ]}
+        />
         <PageHeading id="apps-title" variant="compact">
           Our apps
         </PageHeading>

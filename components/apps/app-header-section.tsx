@@ -1,4 +1,5 @@
 import { AppDownloadButtons } from "@/components/apps/app-download-buttons";
+import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Container } from "@/components/shared/container";
 import { cn } from "@/lib/utils";
 import type { ReactNode } from "react";
@@ -6,6 +7,7 @@ import type { ReactNode } from "react";
 type AppHeaderSectionProps = {
   altText: string;
   appStoreLink: string;
+  href: string;
   children?: ReactNode;
   description: string;
   googlePlayLink?: string;
@@ -23,6 +25,7 @@ export const AppHeaderSection = ({
   children,
   description,
   googlePlayLink,
+  href,
   imageHeight,
   imageCaption,
   imageClassName,
@@ -30,7 +33,17 @@ export const AppHeaderSection = ({
   img,
   title,
 }: AppHeaderSectionProps) => (
-  <section className="py-10 min-[700px]:py-[60px]">
+  <section className="pt-4 pb-10 min-[700px]:pt-6 min-[700px]:pb-[60px]">
+    <Container>
+      <Breadcrumbs
+        className="mb-4 min-[700px]:mb-8"
+        items={[
+          { href: "/", label: "Home" },
+          { href: "/apps", label: "Our apps" },
+          { href, label: title },
+        ]}
+      />
+    </Container>
     <Container className="min-[700px]:grid min-[700px]:grid-cols-2 min-[700px]:items-center min-[700px]:gap-[50px]">
       <div>
         <h1 className="text-[clamp(4rem,8vw,6rem)]">{title}</h1>

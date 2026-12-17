@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Container } from "@/components/shared/container";
 import { TextLink } from "@/components/shared/text-link";
 import type { Metadata } from "next";
@@ -15,19 +16,24 @@ const DriveClassPrivacyPolicy = () => (
   <main
     id="main-content"
     tabIndex={-1}
-    className="pt-10 pb-20 min-[700px]:pt-[60px] min-[700px]:pb-[100px]"
+    className="pt-4 pb-20 min-[700px]:pt-6 min-[700px]:pb-[100px]"
   >
+    <Container size="reading" className="max-w-[820px]">
+      <Breadcrumbs
+        className="mb-4 min-[700px]:mb-8"
+        items={[
+          { href: "/", label: "Home" },
+          { href: "/apps", label: "Our apps" },
+          { href: "/apps/driveclass", label: "DriveClass" },
+          { href: "/apps/driveclass/privacy-policy", label: "Privacy Policy" },
+        ]}
+      />
+    </Container>
     <Container
       size="reading"
       className="max-w-[820px] [&_h1]:text-[clamp(3rem,7vw,4.5rem)] [&_h2]:mt-11 [&_h2]:text-[28px] [&_p]:[overflow-wrap:anywhere]"
     >
-      <TextLink
-        href="/apps/driveclass"
-        className="mb-7 inline-flex min-h-11 items-center text-[15px]"
-      >
-        Back to DriveClass
-      </TextLink>
-      <h1>DriveClass Privacy Policy</h1>
+      <h1>Privacy Policy</h1>
       <p className="mt-[22px]">
         This policy explains how DriveClass for iPhone and Android handles
         information. Your lesson records are processed on your device. We do not

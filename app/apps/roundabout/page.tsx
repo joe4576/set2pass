@@ -66,6 +66,7 @@ const RoundaboutPage = () => (
   <main id="main-content" tabIndex={-1}>
     <AppHeaderSection
       title="Roundabout Simulator"
+      href="/apps/roundabout"
       description="Roundabout Simulator lets you practise the decisions that matter at real UK roundabouts and junctions. Watch the traffic, tap GO when you judge it’s safe, then replay your drive from any angle to see how close it was."
       appStoreLink={appLinks.roundabout}
       googlePlayLink={appLinks.roundaboutGooglePlay}
