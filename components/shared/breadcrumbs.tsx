@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 import { ChevronRight } from "lucide-react";
+import Link from "next/link";
 
 export type Breadcrumb = {
   href: string;
@@ -31,12 +32,12 @@ export const Breadcrumbs = ({ className, items }: BreadcrumbsProps) => {
                   {item.label}
                 </span>
               ) : (
-                <a
+                <Link
                   href={item.href}
                   className="inline-flex min-h-11 items-center text-blue underline decoration-1 underline-offset-[5px] hover:decoration-2"
                 >
                   {item.label}
-                </a>
+                </Link>
               )}
             </li>
           );

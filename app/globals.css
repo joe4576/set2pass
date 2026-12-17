@@ -131,3 +131,41 @@
     transition: none !important;
   }
 }
+
+::view-transition-old(.page-exit) {
+  animation: 120ms ease-out both page-fade-out;
+}
+
+::view-transition-new(.page-enter) {
+  animation: 120ms ease-out both page-fade-in;
+}
+
+::view-transition-group(site-header) {
+  z-index: 1;
+  animation: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 150ms;
+}
+
+@keyframes page-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

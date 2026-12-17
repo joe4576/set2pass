@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export type AppCardProps = {
   name: string;
@@ -19,7 +20,7 @@ export const AppCard = ({
   imageAlt,
   description,
 }: AppCardProps) => (
-  <a
+  <Link
     href={href}
     aria-labelledby={`${href.replaceAll("/", "-")}-title`}
     className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition-colors hover:border-blue focus-visible:border-blue"
@@ -43,5 +44,5 @@ export const AppCard = ({
         <ArrowRight size={18} aria-hidden="true" />
       </span>
     </div>
-  </a>
+  </Link>
 );

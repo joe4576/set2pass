@@ -6,6 +6,7 @@ import { Logo } from "@/components/shared/logo";
 import { NavLink } from "@/components/shared/nav-link";
 import { navLinks } from "@/lib/constants";
 import { Menu, X } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 const mobileNavLinks = [
@@ -51,7 +52,7 @@ export const Navbar = () => {
   }, [mobileOpen]);
   return (
     <header
-      className="sticky top-0 z-50 border-b border-border bg-white"
+      className="sticky top-0 z-50 border-b border-border bg-white [view-transition-name:site-header]"
       ref={headerRef}
     >
       <Container
@@ -76,9 +77,9 @@ export const Navbar = () => {
           variant="cta"
           className="hidden min-[1100px]:inline-flex min-[1100px]:min-h-10 min-[1100px]:px-5 min-[1100px]:py-2"
         >
-          <a href="/#contact" onClick={() => setMobileOpen(false)}>
+          <Link href="/#contact" onClick={() => setMobileOpen(false)}>
             Contact us
-          </a>
+          </Link>
         </Button>
         <button
           ref={toggleRef}
@@ -113,14 +114,14 @@ export const Navbar = () => {
             aria-label="Mobile navigation"
           >
             {mobileNavLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 className="block border-b border-border py-3 text-[18px] text-blue last:border-b-0"
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
         </>

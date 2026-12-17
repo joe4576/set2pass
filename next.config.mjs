@@ -10,6 +10,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  experimental: {
+    viewTransition: true,
+  },
 };
 
 export default (phase) => {
@@ -18,6 +21,7 @@ export default (phase) => {
   if (phase === PHASE_DEVELOPMENT_SERVER) {
     return {
       ...nextConfig,
+      distDir: ".next",
       async redirects() {
         return [
           {

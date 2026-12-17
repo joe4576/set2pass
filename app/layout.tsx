@@ -1,5 +1,6 @@
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
+import { PageTransition } from "@/components/layout/page-transition";
 import { cn } from "@/lib/utils";
 import { PostHogProvider } from "@/providers/posthog-provider";
 import { ReviewCountProvider } from "@/providers/review-count-provider";
@@ -72,7 +73,11 @@ type RootLayoutProps = {
 
 const RootLayout = ({ children }: RootLayoutProps) => {
   return (
-    <html lang="en" className={cn(bodyFont.variable, headingFont.variable)}>
+    <html
+      lang="en"
+      className={cn(bodyFont.variable, headingFont.variable)}
+      data-scroll-behavior="smooth"
+    >
       <body>
         <a
           className="fixed -top-[100px] left-5 z-100 bg-blue px-5 py-3 text-white focus:top-3"
@@ -83,7 +88,7 @@ const RootLayout = ({ children }: RootLayoutProps) => {
         <PostHogProvider>
           <ReviewCountProvider>
             <Navbar />
-            {children}
+            <PageTransition>{children}</PageTransition>
             <Footer />
           </ReviewCountProvider>
         </PostHogProvider>
