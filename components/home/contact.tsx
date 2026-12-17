@@ -1,4 +1,5 @@
 import { ContactLink } from "@/components/home/contact-link";
+import { FacebookIcon } from "@/components/shared/facebook-icon";
 import { Section } from "@/components/shared/section";
 import { Button } from "@/components/ui/button";
 import { contactDetails } from "@/lib/constants";
@@ -31,6 +32,7 @@ export const Contact = ({
             target="_blank"
             rel="noopener noreferrer"
           >
+            <FacebookIcon className="size-5" />
             Message us on Facebook
           </a>
         </Button>
