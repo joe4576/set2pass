@@ -16,10 +16,19 @@ export const Hero = () => (
           Learn to drive
           <br className="hidden min-[1024px]:inline" /> with Set2Pass
         </PageHeading>
-        <p className="mt-6 max-w-[510px] leading-[1.6] [@media(max-width:699px)]:order-1">
+        <p className="mt-6 max-w-[510px] leading-[1.6] [@media(max-width:699px)]:order-1 [@media(max-width:699px)]:max-w-none">
           Professional driving lessons in Locks Heath and surrounding areas.
           Tailored instruction for every learner, from complete beginners to
           those looking to build their confidence.
+        </p>
+        <p className="mt-5 max-w-[510px] border-l-[3px] border-primary pl-4 leading-[1.6] [@media(max-width:699px)]:order-2 [@media(max-width:699px)]:max-w-none">
+          <span className="font-semibold">New:</span> adapted lessons are now
+          available for people with physical disabilities and additional needs,
+          in a car with hand controls, a left-foot accelerator and steering
+          aids.{" "}
+          <TextLink href="/adapted-lessons" className="font-semibold">
+            Find out about adapted lessons
+          </TextLink>
         </p>
         <ActionGroup className="mt-[26px] gap-x-6 gap-y-[18px] [@media(max-width:699px)]:contents">
           <Button

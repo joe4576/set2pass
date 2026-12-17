@@ -37,5 +37,6 @@ export const navLinks = [
   { href: "/#instructors", label: "Instructors" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#reviews", label: "Reviews" },
+  { href: "/adapted-lessons", label: "Adapted lessons" },
   { href: "/apps", label: "Our apps" },
 ];

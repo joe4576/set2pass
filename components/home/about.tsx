@@ -7,6 +7,10 @@ import { lessonDetails } from "@/lib/constants";
 const highlights = [
   "Tailored lessons to match your unique learning style",
   "Patient, friendly instructors who build confidence",
+  <>
+    <TextLink href="/adapted-lessons">Adapted lessons</TextLink> for people with
+    physical disabilities and additional needs
+  </>,
   "Both automatic and manual lessons available",
   <>
     Free online theory training via{" "}
